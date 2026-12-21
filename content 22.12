@@ -1,0 +1,24 @@
+🚀 Today I Learned: File-Based Routing in React using TanStack Router!
+
+Today, I explored how file-based routing works in React applications using TanStack Router.
+
+💡 Key Learnings:
+
+Understanding File-Based Routing.
+Creating multiple routes for different pages.
+Working with Route Trees.
+Understanding Parent and Child Routes.
+Exploring Auto-Generated Route Configuration.
+Learning about Type-Safe Routing with TypeScript.
+
+📌 In my project, I explored three routes:
+
+/ – Home
+/about – About
+/contact – Contact
+
+It's exciting to understand how routing helps organize navigation in modern React applications.
+
+Learning something new every day! 💻
+
+#ReactJS #TanStackRouter #FileBasedRouting #TypeScript #FrontendDevelopment #WebDevelopment

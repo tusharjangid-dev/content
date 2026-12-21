@@ -1,0 +1,22 @@
+🚀 Today I Learned: Building Custom Hooks in React!
+
+Today, I explored and understood how to create a reusable Custom Hook in React using TypeScript.
+
+I worked with a custom hook called useIsMobile() that detects whether a user is accessing a website from a mobile device or a desktop.
+
+💡 Key Learnings:
+
+Understanding Custom Hooks in React.
+Using useState to manage component state.
+Using useEffect to handle side effects.
+Using window.matchMedia() to detect screen size.
+Handling event listeners and cleanup functions.
+Making responsive UI logic reusable across components.
+
+📱 Why is this useful?
+
+Custom Hooks help us write cleaner, reusable, and maintainable React code.
+
+Small concepts, consistent learning, and continuous improvement! 💻
+
+#ReactJS #CustomHooks #TypeScript #FrontendDevelopment #WebDevelopment #LearningEveryday
